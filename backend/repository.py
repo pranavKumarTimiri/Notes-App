@@ -154,3 +154,4 @@ class NoteRepository:
                 results.append(note)
 
         return sorted(results, key=lambda n: n["updated_at"], reverse=True)
+    
